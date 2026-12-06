@@ -1,8 +1,8 @@
 {
-  "": "https://openapi.vercel.sh/vercel.json",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/((?!api/|uploads/|d/|.*\..*).*)",
+      "source": "/((?!api/|uploads/|d/|.*\\..*).*)",
       "destination": "/"
     }
   ]
